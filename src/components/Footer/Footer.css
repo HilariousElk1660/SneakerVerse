@@ -1,0 +1,20 @@
+div.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-formControl.MuiInputBase-sizeSmall.css-quhxjy-MuiInputBase-root-MuiOutlinedInput-root {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 13.1851px;
+    line-height: 16px;
+    color: rgba(148, 163, 184, 0.42);
+    box-sizing: border-box;
+    position: relative;
+    cursor: text;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    border-radius: 4px;
+    height: 100%;
+}
+
+svg.svg-inline--fa.fa-facebook-f {
+    margin-right: 14.13px;
+}

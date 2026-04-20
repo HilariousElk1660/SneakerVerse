@@ -1,0 +1,43 @@
+html,
+body {
+    margin: 0;
+    width: 100%;
+}
+
+div.css-1cxcwyc-MuiSlider-root.MuiSlider-thumb {
+    width: 15px;
+    height: 15px;
+}
+
+span.css-1xcmt9q-MuiSlider-thumb {
+    border: 2px solid white;
+}
+
+span.css-1cxcwyc-MuiSlider-root .MuiSlider-thumb {
+    width: 15px;
+    height: 15px;
+}
+
+div.MuiContainer-root.MuiContainer-maxWidthLg.css-5c1adp-MuiContainer-root {
+    padding: 0;
+    max-width: 1303px;
+}
+
+div.css-19tw4n-MuiFormControl-root-MuiTextField-root {
+    width: 100%;
+}
+
+div.MuiInputBase-root.MuiOutlinedInput-root.MuiInputBase-colorPrimary.MuiInputBase-fullWidth.MuiInputBase-formControl.MuiInputBase-sizeSmall.MuiInputBase-adornedEnd.MuiAutocomplete-inputRoot.css-1n04w30-MuiInputBase-root-MuiOutlinedInput-root > input {
+    padding: 5px 4px 5px 35px;
+    color: #94A3B8;
+    letter-spacing: 1.37px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+div.MuiDialog-root.chat-modal.MuiModal-root.css-1424xw8-MuiModal-root-MuiDialog-root {
+    z-index: 999999;
+}
